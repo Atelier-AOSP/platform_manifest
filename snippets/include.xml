@@ -42,6 +42,6 @@
   <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="vendor_unbundled_google_packages_SystemUIGoogle" remote="atelier" />
 
   <project path="lineage/scripts" name="LineageOS/scripts" groups="tools" remote="github" revision="main" />
-  <project path="tools/extract-utils" name="LineageOS/android_tools_extract-utils" remote="github" />
+  <project path="tools/extract-utils" name="LineageOS/android_tools_extract-utils" remote="github" revision="refs/changes/88/518888/2" />
   <project path="prebuilts/extract-tools" name="LineageOS/android_prebuilts_extract-tools" clone-depth="1" remote="github" />
 </manifest>
